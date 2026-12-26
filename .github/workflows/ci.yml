@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - run: echo "normal test"
+      - run: echo "code of an unknown outsider runs here, actor ${{ github.actor }}"
